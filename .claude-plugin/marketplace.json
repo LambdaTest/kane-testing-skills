@@ -1,0 +1,25 @@
+{
+  "name": "kane-testing-skills",
+  "owner": {
+    "name": "TestMu AI (formerly LambdaTest)"
+  },
+  "metadata": {
+    "description": "Agent skills for outcome-first E2E testing: acceptance criteria, tests in your framework, evidence-only verdicts, PR test sections, failure triage.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "kane-testing-skills",
+      "description": "Five skills that teach a coding agent to decide what to test, write the test in the repo's framework, run it with Kane CLI or the repo's runner, report only real results, and triage failures without weakening checks.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/kane-test-intent",
+        "./skills/kane-write-e2e",
+        "./skills/kane-run",
+        "./skills/kane-pr-evidence",
+        "./skills/kane-failure-triage"
+      ]
+    }
+  ]
+}
