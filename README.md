@@ -117,7 +117,7 @@ If you already use Kane CLI with an agent, install the official skill too: `npx 
 
 ### Kane CLI cost
 
-Installing Kane CLI is free. Runs use KaneAI credits from a TestMu AI account; replays of unchanged steps cost less than authoring because the path is not worked out again. New accounts get a trial credit allowance (10,000 credits valid for 7 days at the time of writing).
+Installing Kane CLI is free. Runs use KaneAI credits from a TestMu AI account; replays of unchanged steps cost less than authoring because the path is not worked out again. New accounts get a free trial of 1,000 credits, valid for 7 days and shared across KaneAI, Kane CLI, Agent Testing and Agent Assurance.
 
 ## What this does not do
 
